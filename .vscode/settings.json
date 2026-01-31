@@ -1,0 +1,19 @@
+{
+  // Use Command Prompt instead of PowerShell to avoid execution policy issues
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  
+  // Alternative: Configure PowerShell to bypass execution policy
+  // "terminal.integrated.profiles.windows": {
+  //   "PowerShell (Bypass)": {
+  //     "source": "PowerShell",
+  //     "args": ["-ExecutionPolicy", "Bypass"]
+  //   }
+  // },
+  // "terminal.integrated.defaultProfile.windows": "PowerShell (Bypass)",
+  
+  // Auto-detect npm scripts
+  "npm.enableScriptExplorer": true,
+  
+  // Enable Playwright test explorer
+  "playwright.reuseBrowser": true
+}
